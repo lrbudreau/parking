@@ -8,7 +8,7 @@ $(document).ready(function () {
 
   const ARCGIS = 'https://services1.arcgis.com/mLNdQKiKsj5Z5YMN/arcgis/rest/services';
   const LOTS_URL = `${ARCGIS}/SurfaceParkingLots/FeatureServer/0`;
-  const BUILDINGS_URL = `${ARCGIS}/BuildingShapes_view/FeatureServer/0`;
+  const BUILDINGS_URL = `${ARCGIS}/BuildingShapesZip4/FeatureServer/0`;
   const ACCESSIBLE_URL = `${ARCGIS}/HandicapVehicleSpaces/FeatureServer/0`;
 
   // Readable names for Purdue's LOT_PERM codes, taken from the legend of
